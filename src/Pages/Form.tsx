@@ -117,7 +117,7 @@ const Form = () => {
         <div className="glass p-8 sm:p-10 rounded-[24px] sm:rounded-[32px] border border-teal-500/30 shadow-[0_10px_40px_rgba(45,212,191,0.15)] bg-[#0f172a]/60 backdrop-blur-xl">
           <div className="text-center mb-8">
             <h2 className="text-2xl sm:text-3xl font-extrabold text-white mb-2">
-              हमारे <span className="text-teal-400">नेटवर्क</span> से जुड़ें
+              हमारे <span className="text-teal-400">नेटवर्क</span> से जुड़ें...
             </h2>
             <p className="text-slate-400 text-sm">
               GOALDEX से जुड़ने और फॉर्म सबमिट करने के लिए, नीचे दी गई सभी
